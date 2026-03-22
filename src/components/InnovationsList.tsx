@@ -88,10 +88,10 @@ export default function InnovationsList() {
       ref={ref}
       className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8"
     >
-      <h2 className="text-pixel-blue text-[10px] sm:text-xs mb-4 text-center">
+      <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-4 text-center">
         {'> 7 AI-DISCOVERED INNOVATIONS'}
       </h2>
-      <p className="text-[#888] text-[7px] sm:text-[8px] mb-6 text-center max-w-xl">
+      <p className="text-[#888] text-xs sm:text-sm mb-6 text-center max-w-xl">
         NOT DESIGNED BY HUMANS — DISCOVERED THROUGH ~3,767 EVOLUTIONARY
         ITERATIONS USING GEMINI 2.5 FLASH
       </p>
@@ -110,19 +110,19 @@ export default function InnovationsList() {
           >
             <div className="flex items-start gap-2">
               <span
-                className="text-[8px] sm:text-[9px] shrink-0"
+                className="text-sm sm:text-base shrink-0 font-bold"
                 style={{ color: item.color }}
               >
                 [{item.id}]
               </span>
               <div>
                 <p
-                  className="text-[7px] sm:text-[9px] mb-1"
+                  className="text-xs sm:text-sm mb-1 font-semibold"
                   style={{ color: item.color }}
                 >
                   {item.name}
                 </p>
-                <p className="text-[#999] text-[6px] sm:text-[7px] leading-3">
+                <p className="text-[#999] text-[10px] sm:text-xs leading-4">
                   {item.detail}
                 </p>
               </div>

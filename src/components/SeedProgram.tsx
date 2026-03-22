@@ -49,7 +49,7 @@ export default function SeedProgram() {
       className="min-h-screen flex items-center justify-center p-4 sm:p-8"
     >
       <div className="w-full max-w-2xl">
-        <h2 className="text-pixel-blue text-[10px] sm:text-xs mb-6 text-center">
+        <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-6 text-center">
           {'> STEP 1: THE SEED PROGRAM'}
         </h2>
 
@@ -57,7 +57,7 @@ export default function SeedProgram() {
         <div className="border-4 border-pixel-blue bg-[#0a0a1a]">
           {/* Editor title bar */}
           <div className="flex items-center gap-2 border-b-2 border-pixel-blue px-3 py-2">
-            <span className="text-pixel-orange text-[7px] sm:text-[8px]">
+            <span className="font-heading text-pixel-orange text-[7px] sm:text-[8px]">
               {'<SEED>'}
             </span>
             <span className="text-white text-[7px] sm:text-[8px]">
@@ -72,11 +72,11 @@ export default function SeedProgram() {
                 className="flex transition-opacity duration-300"
                 style={{ opacity: idx < visibleCount ? 1 : 0 }}
               >
-                <span className="text-[#444] text-[8px] sm:text-[10px] w-6 sm:w-8 text-right mr-3 sm:mr-4 select-none leading-5">
+                <span className="text-[#444] text-xs sm:text-sm w-6 sm:w-8 text-right mr-3 sm:mr-4 select-none leading-6">
                   {line.num}
                 </span>
                 <span
-                  className="text-[8px] sm:text-[10px] whitespace-pre leading-5"
+                  className="text-xs sm:text-sm whitespace-pre leading-6"
                   style={{ color: line.color }}
                 >
                   {line.code || '\u00A0'}
@@ -86,7 +86,7 @@ export default function SeedProgram() {
           </div>
         </div>
 
-        <p className="text-pixel-orange text-[7px] sm:text-[8px] mt-4 text-center">
+        <p className="text-pixel-orange text-xs sm:text-sm mt-4 text-center">
           THIS IS WHERE EVOLUTION BEGINS
         </p>
       </div>

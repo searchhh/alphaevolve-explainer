@@ -11,6 +11,11 @@
 body {
   background: #0f0f23;
   color: #ffffff;
+  font-family: var(--font-pixelify), monospace;
+}
+
+/* Section titles keep the chunky pixel font */
+.font-heading {
   font-family: var(--font-press-start-2p), monospace;
 }
 

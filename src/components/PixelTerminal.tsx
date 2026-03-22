@@ -43,21 +43,21 @@ export default function PixelTerminal() {
             <div className="w-3 h-3 bg-pixel-orange" />
             <div className="w-3 h-3 bg-pixel-blue" />
             <div className="w-3 h-3 bg-pixel-green" />
-            <span className="text-pixel-green text-[7px] sm:text-[8px] ml-2">
+            <span className="font-heading text-pixel-green text-[7px] sm:text-[8px] ml-2">
               alphaevolve.exe
             </span>
           </div>
           {/* Terminal body */}
           <div className="p-4 sm:p-6 min-h-[120px]">
             <div className="flex flex-wrap">
-              <span className="text-pixel-green text-[10px] sm:text-xs mr-2">
+              <span className="text-pixel-green text-sm sm:text-lg mr-2">
                 $
               </span>
-              <span className="text-pixel-green text-[10px] sm:text-xs leading-relaxed break-all">
+              <span className="text-pixel-green text-sm sm:text-lg leading-relaxed break-all">
                 {displayed}
               </span>
               <span
-                className={`text-pixel-green text-[10px] sm:text-xs transition-opacity duration-100 ${
+                className={`text-pixel-green text-sm sm:text-lg transition-opacity duration-100 ${
                   cursorOn ? 'opacity-100' : 'opacity-0'
                 }`}
               >

@@ -211,10 +211,10 @@ export default function PopulationIslands() {
       ref={containerRef}
       className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8"
     >
-      <h2 className="text-pixel-blue text-[10px] sm:text-xs mb-4 text-center">
+      <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-4 text-center">
         {'> STEP 3: POPULATION & ISLANDS'}
       </h2>
-      <p className="text-[#888] text-[7px] sm:text-[8px] mb-6 text-center max-w-lg">
+      <p className="text-[#888] text-xs sm:text-sm mb-6 text-center max-w-lg">
         Programs live on separate islands. The best programs occasionally
         migrate, spreading good ideas across populations.
       </p>

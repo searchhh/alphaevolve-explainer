@@ -52,7 +52,7 @@ export default function EvolutionLoop() {
       ref={ref}
       className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8"
     >
-      <h2 className="text-pixel-blue text-[10px] sm:text-xs mb-8 text-center">
+      <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-8 text-center">
         {'> STEP 2: THE EVOLUTION LOOP'}
       </h2>
 
@@ -78,14 +78,14 @@ export default function EvolutionLoop() {
         {/* Active step description */}
         <div className="mt-6 sm:mt-8 min-h-[40px] flex items-center justify-center">
           <p
-            className="text-[8px] sm:text-[10px] text-center transition-colors duration-300"
+            className="text-xs sm:text-sm text-center transition-colors duration-300"
             style={{ color: STEPS[activeStep].color }}
           >
             {STEPS[activeStep].detail}
           </p>
         </div>
 
-        <p className="text-pixel-orange text-[7px] sm:text-[8px] mt-4 text-center">
+        <p className="text-pixel-orange text-xs sm:text-sm mt-4 text-center">
           REPEAT x1000s OF GENERATIONS
         </p>
       </div>
@@ -110,7 +110,7 @@ function StepBox({
       }}
     >
       <span
-        className="text-[7px] sm:text-[9px] whitespace-pre-line leading-4"
+        className="text-xs sm:text-sm whitespace-pre-line leading-5"
         style={{ color: active ? step.color : '#666' }}
       >
         {step.label}

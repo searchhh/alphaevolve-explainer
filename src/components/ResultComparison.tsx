@@ -103,7 +103,7 @@ export default function ResultComparison() {
       ref={containerRef}
       className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8"
     >
-      <h2 className="text-pixel-blue text-[10px] sm:text-xs mb-8 text-center">
+      <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-8 text-center">
         {'> THE RESULT'}
       </h2>
       <canvas
@@ -112,7 +112,7 @@ export default function ResultComparison() {
         height={CANVAS_H}
         className="max-w-full h-auto"
       />
-      <p className="text-pixel-green text-[7px] sm:text-[8px] mt-6 text-center">
+      <p className="text-pixel-green text-xs sm:text-sm mt-6 text-center">
         COMPOSITE SCORE: 45.02 → 65.25 (+44.9% IMPROVEMENT)
       </p>
     </section>
