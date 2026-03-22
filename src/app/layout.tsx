@@ -1,11 +1,10 @@
 import type { Metadata } from "next";
-import { Press_Start_2P, Pixelify_Sans } from "next/font/google";
+import { Press_Start_2P, Inter } from "next/font/google";
 import "./globals.css";
 
-const pixelBody = Pixelify_Sans({
-  weight: ["400", "500", "600", "700"],
+const bodyFont = Inter({
   subsets: ["latin"],
-  variable: "--font-pixelify",
+  variable: "--font-body",
 });
 
 const pixelHeading = Press_Start_2P({
@@ -26,7 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${pixelBody.variable} ${pixelHeading.variable} h-full`}>
+    <html lang="en" className={`${bodyFont.variable} ${pixelHeading.variable} h-full`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
