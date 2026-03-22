@@ -3,6 +3,8 @@ import SeedProgram from '@/components/SeedProgram';
 import EvolutionLoop from '@/components/EvolutionLoop';
 import PopulationIslands from '@/components/PopulationIslands';
 import ResultComparison from '@/components/ResultComparison';
+import ScenarioBreakdown from '@/components/ScenarioBreakdown';
+import InnovationsList from '@/components/InnovationsList';
 
 export default function Home() {
   return (
@@ -12,6 +14,8 @@ export default function Home() {
       <EvolutionLoop />
       <PopulationIslands />
       <ResultComparison />
+      <ScenarioBreakdown />
+      <InnovationsList />
     </main>
   );
 }
