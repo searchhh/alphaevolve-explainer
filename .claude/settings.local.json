@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(source ~/.nvm/nvm.sh)",
+      "Bash(nvm use:*)",
+      "Read(//usr/local/bin/**)",
+      "Read(//home/zhi/.local/share/**)",
+      "Read(//usr/local/**)",
+      "Bash(npx next@14 build)",
+      "Bash(npx -y typescript@5 tsc --noEmit --project /home/zhi/scripts/PID_Disco/V2_Power_Balance/alphaevolve-explainer/tsconfig.json)",
+      "Bash(npx:*)",
+      "Bash(ls /usr/local/bin/node*)",
+      "Read(//usr/bin/**)",
+      "Bash(apt list:*)",
+      "Bash(curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.1/install.sh)",
+      "Bash(bash)",
+      "Bash(gh auth:*)",
+      "Bash(curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg)",
+      "Bash(sudo dd:*)",
+      "Bash(sudo chmod:*)",
+      "Bash(sudo tee:*)",
+      "Bash(sudo apt:*)",
+      "Bash(mkdir -p ~/.local/bin)",
+      "Bash(curl -fsSL https://github.com/cli/cli/releases/download/v2.67.0/gh_2.67.0_linux_amd64.tar.gz)",
+      "Bash(tar xz:*)",
+      "Bash(cp /tmp/gh_2.67.0_linux_amd64/bin/gh ~/.local/bin/gh)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(gh --version)",
+      "Bash(gh api:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"Initial commit: AlphaEvolve pixel-art explainer:*)"
+    ]
+  }
+}

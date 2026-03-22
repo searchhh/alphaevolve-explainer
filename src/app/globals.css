@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #0f0f23;
+  --color-foreground: #ffffff;
+  --color-pixel-green: #00ff41;
+  --color-pixel-blue: #00d4ff;
+  --color-pixel-orange: #ff6b35;
+}
+
+body {
+  background: #0f0f23;
+  color: #ffffff;
+  font-family: var(--font-press-start-2p), monospace;
+}
+
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f0f23;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #00ff41;
+}
