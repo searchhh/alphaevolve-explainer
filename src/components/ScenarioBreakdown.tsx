@@ -105,10 +105,10 @@ export default function ScenarioBreakdown() {
       ref={ref}
       className="min-h-screen flex flex-col items-center justify-center p-4 sm:p-8"
     >
-      <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-4 text-center">
+      <h2 className="font-heading text-pixel-blue text-sm sm:text-base mb-4 text-center">
         {'> WHERE DID THE +44.9% COME FROM?'}
       </h2>
-      <p className="text-[#888] text-xs sm:text-sm mb-6 text-center max-w-xl">
+      <p className="text-[#888] text-sm sm:text-base mb-6 text-center max-w-xl">
         EACH CONTROLLER IS TESTED ACROSS 7 SCENARIOS WITH WEIGHTED SCORING
       </p>
 
@@ -127,19 +127,19 @@ export default function ScenarioBreakdown() {
         <div className="p-3 sm:p-4">
           {/* Column headers */}
           <div className="grid grid-cols-[1fr_40px_50px_50px_60px] sm:grid-cols-[1fr_50px_65px_65px_70px] gap-1 pb-2 border-b border-[#333] mb-2">
-            <span className="text-[#666] text-[10px] sm:text-xs">
+            <span className="text-[#666] text-sm sm:text-base">
               SCENARIO
             </span>
-            <span className="text-[#666] text-[10px] sm:text-xs text-right">
+            <span className="text-[#666] text-sm sm:text-base text-right">
               WT
             </span>
-            <span className="text-[#ff6b35] text-[10px] sm:text-xs text-right">
+            <span className="text-[#ff6b35] text-sm sm:text-base text-right">
               SEED
             </span>
-            <span className="text-[#00ff41] text-[10px] sm:text-xs text-right">
+            <span className="text-[#00ff41] text-sm sm:text-base text-right">
               EVOL
             </span>
-            <span className="text-[#00d4ff] text-[10px] sm:text-xs text-right">
+            <span className="text-[#00d4ff] text-sm sm:text-base text-right">
               GAIN
             </span>
           </div>
@@ -156,22 +156,22 @@ export default function ScenarioBreakdown() {
               }}
             >
               <span
-                className="text-[10px] sm:text-xs truncate"
+                className="text-sm sm:text-base truncate"
                 style={{ color: s.highlight ? '#ffffff' : '#999' }}
               >
                 {s.name}
               </span>
-              <span className="text-[#666] text-[10px] sm:text-xs text-right">
+              <span className="text-[#666] text-sm sm:text-base text-right">
                 {s.weight}
               </span>
-              <span className="text-[#ff6b35] text-[10px] sm:text-xs text-right">
+              <span className="text-[#ff6b35] text-sm sm:text-base text-right">
                 {s.seed.toFixed(1)}
               </span>
-              <span className="text-[#00ff41] text-[10px] sm:text-xs text-right">
+              <span className="text-[#00ff41] text-sm sm:text-base text-right">
                 {s.evolved.toFixed(1)}
               </span>
               <span
-                className="text-[10px] sm:text-xs text-right font-bold"
+                className="text-sm sm:text-base text-right font-bold"
                 style={{
                   color: s.highlight ? '#00d4ff' : '#666',
                 }}
@@ -186,19 +186,19 @@ export default function ScenarioBreakdown() {
             className="grid grid-cols-[1fr_40px_50px_50px_60px] sm:grid-cols-[1fr_50px_65px_65px_70px] gap-1 pt-2 mt-2 border-t-2 border-pixel-green transition-opacity duration-500"
             style={{ opacity: visibleRows > SCENARIOS.length ? 1 : 0 }}
           >
-            <span className="text-pixel-green text-xs sm:text-sm font-bold">
+            <span className="text-pixel-green text-sm sm:text-base font-bold">
               COMPOSITE
             </span>
-            <span className="text-[#666] text-xs sm:text-sm text-right">
+            <span className="text-[#666] text-sm sm:text-base text-right">
               100%
             </span>
-            <span className="text-[#ff6b35] text-xs sm:text-sm text-right font-bold">
+            <span className="text-[#ff6b35] text-sm sm:text-base text-right font-bold">
               45.02
             </span>
-            <span className="text-[#00ff41] text-xs sm:text-sm text-right font-bold">
+            <span className="text-[#00ff41] text-sm sm:text-base text-right font-bold">
               65.25
             </span>
-            <span className="text-[#00d4ff] text-xs sm:text-sm text-right font-bold">
+            <span className="text-[#00d4ff] text-sm sm:text-base text-right font-bold">
               +44.9%
             </span>
           </div>
@@ -210,7 +210,7 @@ export default function ScenarioBreakdown() {
         <p className="font-heading text-pixel-orange text-[8px] sm:text-[10px] mb-2">
           {'> KEY INSIGHT'}
         </p>
-        <p className="text-[#999] text-xs sm:text-sm leading-5">
+        <p className="text-[#999] text-sm sm:text-base leading-5">
           The largest gains (+108% to +731%) occur at high step-up ratios (30V,
           35V) and combined disturbance scenarios — exactly where the seed
           controller&apos;s slow V_in estimator was the primary bottleneck. The

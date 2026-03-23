@@ -78,14 +78,14 @@ export default function EvolutionLoop() {
         {/* Active step description */}
         <div className="mt-6 sm:mt-8 min-h-[40px] flex items-center justify-center">
           <p
-            className="text-xs sm:text-sm text-center transition-colors duration-300"
+            className="text-sm sm:text-base text-center transition-colors duration-300"
             style={{ color: STEPS[activeStep].color }}
           >
             {STEPS[activeStep].detail}
           </p>
         </div>
 
-        <p className="text-pixel-orange text-xs sm:text-sm mt-4 text-center">
+        <p className="text-pixel-orange text-sm sm:text-base mt-4 text-center">
           REPEAT x1000s OF GENERATIONS
         </p>
       </div>
@@ -110,7 +110,7 @@ function StepBox({
       }}
     >
       <span
-        className="text-xs sm:text-sm whitespace-pre-line leading-5"
+        className="text-sm sm:text-base whitespace-pre-line leading-5"
         style={{ color: active ? step.color : '#666' }}
       >
         {step.label}

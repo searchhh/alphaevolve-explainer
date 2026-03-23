@@ -72,11 +72,11 @@ export default function SeedProgram() {
                 className="flex transition-opacity duration-300"
                 style={{ opacity: idx < visibleCount ? 1 : 0 }}
               >
-                <span className="text-[#444] text-xs sm:text-sm w-6 sm:w-8 text-right mr-3 sm:mr-4 select-none leading-6">
+                <span className="text-[#444] text-sm sm:text-base w-6 sm:w-8 text-right mr-3 sm:mr-4 select-none leading-6">
                   {line.num}
                 </span>
                 <span
-                  className="text-xs sm:text-sm whitespace-pre leading-6"
+                  className="text-sm sm:text-base whitespace-pre leading-6"
                   style={{ color: line.color }}
                 >
                   {line.code || '\u00A0'}
@@ -86,7 +86,7 @@ export default function SeedProgram() {
           </div>
         </div>
 
-        <p className="text-pixel-orange text-xs sm:text-sm mt-4 text-center">
+        <p className="text-pixel-orange text-sm sm:text-base mt-4 text-center">
           THIS IS WHERE EVOLUTION BEGINS
         </p>
       </div>

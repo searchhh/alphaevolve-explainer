@@ -214,7 +214,7 @@ export default function PopulationIslands() {
       <h2 className="font-heading text-pixel-blue text-[10px] sm:text-xs mb-4 text-center">
         {'> STEP 3: POPULATION & ISLANDS'}
       </h2>
-      <p className="text-[#888] text-xs sm:text-sm mb-6 text-center max-w-lg">
+      <p className="text-[#888] text-sm sm:text-base mb-6 text-center max-w-lg">
         Programs live on separate islands. The best programs occasionally
         migrate, spreading good ideas across populations.
       </p>

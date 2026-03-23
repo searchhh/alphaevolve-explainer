@@ -112,7 +112,7 @@ export default function ResultComparison() {
         height={CANVAS_H}
         className="max-w-full h-auto"
       />
-      <p className="text-pixel-green text-xs sm:text-sm mt-6 text-center">
+      <p className="text-pixel-green text-sm sm:text-base mt-6 text-center">
         COMPOSITE SCORE: 45.02 → 65.25 (+44.9% IMPROVEMENT)
       </p>
     </section>
